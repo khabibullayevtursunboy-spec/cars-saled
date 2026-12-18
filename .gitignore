@@ -1,15 +1,1 @@
-﻿node_modules/
-dist/
-.output/
-.vite/
-.DS_Store
-Thumbs.db
-*.log
-.env
-.env.*
-data/*.db
-data/*.db-shm
-data/*.db-wal
-public/cars/uploads/*
-!public/cars/uploads/.gitkeep
-_kmap.txt
+﻿
