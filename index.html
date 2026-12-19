@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./scroll-video.css" />
   <link rel="stylesheet" href="./styles.css" />
   <link rel="stylesheet" href="./winter.css" />
 </head>
@@ -38,49 +39,30 @@
   </header>
 
     <main id="home">
-    <section class="hero hero-home">
-      <div class="hero-bg">
-        <img src="./public/orqa-fon/home-bg.jpg" alt="" class="hero-bg-img home-bg-img" id="homeHeroBg" />
-        <div class="hero-overlay hero-overlay-left"></div>
-        <div class="hero-overlay hero-overlay-bottom"></div>
-        <div class="hero-glow hero-glow-gold"></div>
-        <div class="hero-glow hero-glow-soft"></div>
-      </div>
-      <div class="container hero-grid home-hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow reveal"><span class="eyebrow-line"></span>KHABIBULLAYEV MASHINA DOKONI</p>
-          <h1 class="hero-title reveal d1">
-            <span class="hero-title-line">ORZUDAGI</span>
-            <span class="hero-title-line accent">MASHINA</span>
-            <span class="hero-title-line">SHU YERDA.</span>
-          </h1>
-          <p class="hero-lead reveal d2">Premium, VIP va kundalik avtomobillar. Chiroyli tanlov, halol kelishuv va tezkor xizmat — barchasi bitta joyda.</p>
-          <div class="hero-actions reveal d3">
-            <a class="btn btn-primary btn-lg" href="./mashinalar.html" id="startBtn">
-              Boshlash
+        <section class="sv hero-scroll" data-src="./public/hero-video/hero.mp4" data-poster="./public/hero-video/hero.jpg" data-length="380">
+      <div class="sv-sticky">
+        <div class="sv-step hero-scroll-step" data-from="-0.02" data-to="0.30">
+          <p class="eyebrow"><span class="eyebrow-line"></span>KHABIBULLAYEV MASHINA DOKONI</p>
+          <h1 class="hero-title hero-scroll-title">KHABIBULLAYEV</h1>
+          <p class="hero-scroll-sub">PREMIUM • VIP • ISHONCH</p>
+        </div>
+        <div class="sv-step hero-scroll-step hero-scroll-step-right" data-from="0.34" data-to="0.62">
+          <p class="hero-scroll-kicker">VIP AVTO SALON</p>
+          <h2 class="hero-scroll-big">VIP</h2>
+          <p class="hero-scroll-sub">Tanlangan mashinalar. Aniq narx. Tezkor kelishuv.</p>
+        </div>
+        <div class="sv-step hero-scroll-step" data-from="0.66" data-to="0.98">
+          <p class="hero-scroll-kicker">PREMIUM SIFAT</p>
+          <h2 class="hero-scroll-big">PREMIUM</h2>
+          <p class="hero-scroll-sub">Orzudagi mashinangizni bugun tanlang.</p>
+          <div class="hero-actions hero-scroll-actions">
+            <a class="btn btn-primary btn-lg" href="./mashinalar.html">Boshlash
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a class="btn btn-ghost btn-lg" href="tel:+998901234567">Bog'lanish</a>
           </div>
-          <div class="hero-stats reveal d4">
-            <div class="stat"><span class="stat-num">17+</span><span class="stat-label">Mashina</span></div>
-            <div class="stat-divider"></div>
-            <div class="stat"><span class="stat-num">VIP</span><span class="stat-label">Kolleksiya</span></div>
-            <div class="stat-divider"></div>
-            <div class="stat"><span class="stat-num">5 MIN</span><span class="stat-label">Tez buyurtma</span></div>
-          </div>
         </div>
-        <div class="home-hero-showcase reveal d3">
-          <div class="showcase-card showcase-card-main">
-            <img id="showcaseMain" src="./public/kartochkalar/Lamborghini URUS.jpg" alt="Mashina" />
-            <div class="showcase-overlay"></div>
-            <div class="showcase-badge"><span class="pill pill-gold">PREMIUM TANLOV</span></div>
-          </div>
-          <div class="showcase-mini-grid">
-            <div class="showcase-card showcase-mini"><img id="showcaseMini1" src="./public/kartochkalar/Porsche Power &amp; Precision - The Ultimate Driving Machine.jpg" alt="Mashina" /></div>
-            <div class="showcase-card showcase-mini"><img id="showcaseMini2" src="./public/kartochkalar/k20.jpg" alt="Mashina" /></div>
-          </div>
-        </div>
+        <div class="hero-scroll-hint"><span>SCROLL</span><span class="scroll-line"></span></div>
       </div>
     </section>
 
@@ -163,8 +145,13 @@
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.09 10a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.5"/></svg>
   </a>
 
+  <script src="./scroll-video.js"></script>
   <script src="./app.js"></script>
   <script src="./fun.js" defer></script>
   <script src="./winter.js" defer></script>
 </body>
 </html>
+
+
+
+

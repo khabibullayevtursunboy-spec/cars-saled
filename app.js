@@ -321,7 +321,7 @@ function renderCars(filter) {
     posterGrid.innerHTML = imgs.map((s, i) => `<div class="gcard"><img src="${s}" alt="Mashina ${i+1}" loading="lazy"></div>`).join('');
   }
 
-  // Animated showcase rotation
+  // Animated showcase rotation (only on pages that still have showcase cards)
   const main = document.getElementById('showcaseMain');
   const mini1 = document.getElementById('showcaseMini1');
   const mini2 = document.getElementById('showcaseMini2');
@@ -331,22 +331,22 @@ function renderCars(filter) {
   function swap(el, src) {
     if (!el) return;
     const card = el.closest('.showcase-card') || el.parentElement;
+    if (!card) return;
     card.classList.add('fading');
     setTimeout(() => {
       el.src = src;
       el.onload = () => card.classList.remove('fading');
-      // fallback
       setTimeout(() => card.classList.remove('fading'), 300);
     }, 350);
   }
-  setInterval(() => {
-    idx = (idx + 1) % pool.length;
-    swap(main, pool[idx % pool.length]);
-    swap(mini1, pool[(idx + 5) % pool.length]);
-    swap(mini2, pool[(idx + 11) % pool.length]);
-  }, 3200);
-
-  // subtle hero bg drift
+  if (main || mini1 || mini2) {
+    setInterval(() => {
+      idx = (idx + 1) % pool.length;
+      swap(main, pool[idx % pool.length]);
+      swap(mini1, pool[(idx + 5) % pool.length]);
+      swap(mini2, pool[(idx + 11) % pool.length]);
+    }, 3200);
+  }
   if (heroBg) {
     let b = 0;
     const bgPool = [pool[0], pool[3], pool[5], pool[9], pool[1]].filter(Boolean);
@@ -358,6 +358,7 @@ function renderCars(filter) {
     }, 5000);
   }
 })();
+
 
 
 
